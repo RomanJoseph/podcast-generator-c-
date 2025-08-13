@@ -1,0 +1,58 @@
+# ---- .NET / ASP.NET Core ----
+bin/
+obj/
+out/
+*.exe
+*.dll
+*.pdb
+*.cache
+*.log
+*.db
+*.db-wal
+*.db-shm
+
+# Arquivos de publicação
+*.publish.xml
+*.user
+*.suo
+*.userprefs
+*.csproj.user
+
+# IDEs e editores
+.vscode/
+.vs/
+.idea/
+*.swp
+
+# Logs
+*.log
+logs/
+log/
+
+# Configurações locais
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+# Variáveis de ambiente
+.env
+.env.*
+
+# Backup
+*.bak
+*.tmp
+*.temp
+
+# Pacotes e dependências
+packages/
+wwwroot/lib/
+node_modules/
+
+# Testes e cobertura
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+# Docker
+docker-compose.override.yml

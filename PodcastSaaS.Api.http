@@ -1,0 +1,6 @@
+@PodcastSaaS.Api_HostAddress = http://localhost:5056
+
+GET {{PodcastSaaS.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
